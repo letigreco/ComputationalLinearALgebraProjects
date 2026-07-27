@@ -1,79 +1,85 @@
-# Computational Linear Algebra Coursework
+# Computational Linear Algebra Projects
 
-Collection of numerical assignments developed for the **Computational Linear Algebra** course at Politecnico di Torino.
+Collection of assignments developed for the **Computational Linear Algebra** course at Politecnico di Torino.
 
-The repository contains three Jupyter Notebook projects covering Principal Component Analysis, the PageRank algorithm, and a custom implementation of the Singular Value Decomposition.
+The repository contains three projects covering Principal Component Analysis and clustering, the PageRank algorithm, and a custom implementation of the Singular Value Decomposition.
 
 ## Repository Structure
 
 ```text
-computational-linear-algebra-coursework/
+computational-linear-algebra-projects/
 ├── README.md
 │
-├── pca/
-│   └── HWpca2526_Greco.ipynb
+├── pca and clustering/
+│   ├── pca_clustering.ipynb
+│   ├── columns_hw.csv
+│   └── responses_hw.csv
 │
 ├── pagerank/
 │   ├── PageRankAlgorithm_Greco.ipynb
-│   └── Page_Rank_homework_Greco.pdf
+│   ├── Page_Rank_homework_Greco.pdf
+│   └── hollins.dat
 │
-└── svd/
+└── svd implementation/
     ├── SVDimplementation_Greco.ipynb
-    └── SVDimplementation_Greco.pdf
+    └── dataset.csv
 ```
 
-## Assignments
+## Projects
 
-### Principal Component Analysis
+### PCA and Clustering
 
-The PCA notebook explores dimensionality reduction through Principal Component Analysis, including data preprocessing, covariance-based analysis, principal components, and explained variance.
+Analysis based on Principal Component Analysis and clustering techniques.
 
-File:
+The notebook includes:
 
-- `pca/HWpca2526_Greco.ipynb`
+- data loading and preprocessing;
+- dimensionality reduction using PCA;
+- analysis of explained variance;
+- visualization of the principal components;
+- clustering in the reduced-dimensional space.
+
+Files:
+
+- `pca and clustering/pca_clustering.ipynb`
+- `pca and clustering/columns_hw.csv`
+- `pca and clustering/responses_hw.csv`
 
 ### PageRank Algorithm
 
 Implementation and analysis of the PageRank algorithm using linear algebra and graph theory.
 
-The assignment includes:
+The project includes:
 
 - construction of link and Google matrices;
 - computation of PageRank using the power method;
 - treatment of dangling nodes;
 - sparse matrix representation;
-- validation using eigenvalue decomposition and NetworkX;
-- application to a large directed web graph;
-- theoretical exercises on stochastic matrices, eigenvectors, connectivity, and convergence.
+- validation through eigenvalue decomposition and NetworkX;
+- application to a directed web graph;
+- theoretical exercises on stochastic matrices, eigenvectors and convergence.
 
 Files:
 
 - `pagerank/PageRankAlgorithm_Greco.ipynb`
 - `pagerank/Page_Rank_homework_Greco.pdf`
+- `pagerank/hollins.dat`
 
 ### Singular Value Decomposition
 
-Custom implementation of a Singular Value Decomposition algorithm.
+Custom implementation of the Singular Value Decomposition algorithm.
 
-The assignment includes:
+The notebook includes:
 
 - matrix bidiagonalization using Householder reflections;
 - QR factorization with column pivoting;
-- reconstruction and numerical validation of the SVD;
+- numerical reconstruction and validation of the SVD;
 - comparison between the custom SVD implementation and `sklearn.decomposition.PCA`.
 
 Files:
 
-- `svd/SVDimplementation_Greco.ipynb`
-- `svd/SVDimplementation_Greco.pdf`
-
-## Data
-
-The datasets used in the assignments are not included in this repository.
-
-To reproduce the analyses, place the required files in the corresponding assignment folder and verify the paths used in the data-loading cells of each notebook.
-
-Some notebooks were developed using datasets distributed as part of the course material and may therefore not run completely without the original input files.
+- `svd implementation/SVDimplementation_Greco.ipynb`
+- `svd implementation/dataset.csv`
 
 ## Requirements
 
@@ -92,15 +98,17 @@ The main dependencies can be installed with:
 pip install numpy pandas scipy matplotlib networkx scikit-learn jupyter
 ```
 
-## Running the Notebooks
+## Running the Projects
 
-Clone or download the repository and start Jupyter Notebook from the project directory:
+Clone or download the repository and start Jupyter Notebook from the main project directory:
 
 ```bash
 jupyter notebook
 ```
 
-Then open the desired notebook and run its cells in order.
+Open the notebook corresponding to the desired project and run the cells in order.
+
+The data files must remain in the same folders as their corresponding notebooks unless the file paths inside the notebooks are updated.
 
 ## Author
 
